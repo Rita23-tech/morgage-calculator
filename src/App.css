@@ -1,0 +1,68 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #14141f;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.app {
+  width: 100%;
+  max-width: 480px;
+  padding: 2.5rem 2rem;
+  text-align: center;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+label {
+  display: block;
+  text-align: left;
+  font-size: 0.85rem;
+  color: #c9c9e0;
+  margin-top: 1rem;
+  margin-bottom: 0.3rem;
+}
+
+input {
+  width: 100%;
+  padding: 0.7rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1px solid #3a3a55;
+  background: #1f1f30;
+  color: #fff;
+}
+
+input:focus {
+  outline: none;
+  border-color: #ff4fa3;
+  /* so this makes it that, when you tap into an input, the border turns pink, showing you that you tapped into it*/
+}
+
+h2 {
+  margin-top: 2.5rem;
+  font-size: 1.2rem;
+  color: #c9c9e0;
+}
+
+.app p {
+  font-size: 1.1rem;
+  margin: 0.4rem 0;
+}
+
+.app p:last-child {
+  font-size: 1.6rem;
+  font-weight: bold;
+  color: #F4C2C2;
+  /* .app p: last-child, targets the last PARAGRAPH in your app which in this case is the monthly payment*/
+}
